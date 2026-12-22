@@ -210,13 +210,9 @@ The Inter-Process Chat Application demonstrates the practical implementation of 
 By combining POSIX Message Queues, Shared Memory, Semaphores, and Multithreading, the project provides an example of how independent processes can communicate, share information, and coordinate their activities in a Linux environment.
 
 ## 13. Group Members
-
-| Name | Registration Number |
-|---|---|
-| [Member 1] | [Registration Number] |
-| [Member 2] | [Registration Number] |
-| [Member 3] | [Registration Number] |
-
+solo
+Afifa Khan 
+FA24-BCS-013
 ## 14. Course Information
 
 - **Course:** Operating Systems Lab
